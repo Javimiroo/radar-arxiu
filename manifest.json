@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-11-30T09:31:35Z",
+  "actualitzat": "2026-11-30T09:41:41Z",
   "composit": {
     "2026-11-23T00:00:00Z": "data/composit/20261123/radar_20261123000000.png",
     "2026-11-23T00:10:00Z": "data/composit/20261123/radar_20261123001000.png",
@@ -1009,7 +1009,17 @@
     "2026-11-30T07:10:00Z": "data/composit/20261130/radar_20261130071000.png",
     "2026-11-30T07:20:00Z": "data/composit/20261130/radar_20261130072000.png",
     "2026-11-30T07:30:00Z": "data/composit/20261130/radar_20261130073000.png",
-    "2026-11-30T07:40:00Z": "data/composit/20261130/radar_20261130074000.png"
+    "2026-11-30T07:40:00Z": "data/composit/20261130/radar_20261130074000.png",
+    "2026-11-30T07:50:00Z": "data/composit/20261130/radar_20261130075000.png",
+    "2026-11-30T08:00:00Z": "data/composit/20261130/radar_20261130080000.png",
+    "2026-11-30T08:10:00Z": "data/composit/20261130/radar_20261130081000.png",
+    "2026-11-30T08:20:00Z": "data/composit/20261130/radar_20261130082000.png",
+    "2026-11-30T08:30:00Z": "data/composit/20261130/radar_20261130083000.png",
+    "2026-11-30T08:40:00Z": "data/composit/20261130/radar_20261130084000.png",
+    "2026-11-30T08:50:00Z": "data/composit/20261130/radar_20261130085000.png",
+    "2026-11-30T09:00:00Z": "data/composit/20261130/radar_20261130090000.png",
+    "2026-11-30T09:10:00Z": "data/composit/20261130/radar_20261130091000.png",
+    "2026-11-30T09:20:00Z": "data/composit/20261130/radar_20261130092000.png"
   },
   "echotop_composit": {
     "2026-11-23T00:00:00Z": "data/echotop/composit/20261123/echotop_20261123000000.png",
@@ -1718,7 +1728,13 @@
     "2026-11-30T07:10:00Z": "data/echotop/composit/20261130/echotop_20261130071000.png",
     "2026-11-30T07:20:00Z": "data/echotop/composit/20261130/echotop_20261130072000.png",
     "2026-11-30T07:30:00Z": "data/echotop/composit/20261130/echotop_20261130073000.png",
-    "2026-11-30T07:40:00Z": "data/echotop/composit/20261130/echotop_20261130074000.png"
+    "2026-11-30T07:40:00Z": "data/echotop/composit/20261130/echotop_20261130074000.png",
+    "2026-11-30T08:10:00Z": "data/echotop/composit/20261130/echotop_20261130081000.png",
+    "2026-11-30T08:40:00Z": "data/echotop/composit/20261130/echotop_20261130084000.png",
+    "2026-11-30T08:50:00Z": "data/echotop/composit/20261130/echotop_20261130085000.png",
+    "2026-11-30T09:00:00Z": "data/echotop/composit/20261130/echotop_20261130090000.png",
+    "2026-11-30T09:10:00Z": "data/echotop/composit/20261130/echotop_20261130091000.png",
+    "2026-11-30T09:20:00Z": "data/echotop/composit/20261130/echotop_20261130092000.png"
   },
   "radars_individuals": {
     "AHR": {
@@ -2549,7 +2565,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/CCD/20261130/echotop_CCD_20261130092000.png"
     },
     "CLG": {
       "2026-11-23T00:00:00Z": "data/echotop/CLG/20261123/echotop_CLG_20261123000000.png",
@@ -3187,7 +3206,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/CLG/20261130/echotop_CLG_20261130092000.png"
     },
     "CLL": {
       "2026-11-23T00:00:00Z": "data/echotop/CLL/20261123/echotop_CLL_20261123000000.png",
@@ -3812,7 +3834,10 @@
       "2026-11-30T06:00:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130060000.png",
       "2026-11-30T06:10:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130061000.png",
       "2026-11-30T06:40:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130064000.png",
-      "2026-11-30T07:20:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130072000.png"
+      "2026-11-30T07:20:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130072000.png",
+      "2026-11-30T08:10:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130081000.png",
+      "2026-11-30T08:40:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130084000.png",
+      "2026-11-30T08:50:00Z": "data/echotop/CLL/20261130/echotop_CLL_20261130085000.png"
     },
     "COR": {},
     "FTN": {
@@ -4451,7 +4476,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/FTN/20261130/echotop_FTN_20261130092000.png"
     },
     "GLD": {
       "2026-11-23T00:00:00Z": "data/echotop/GLD/20261123/echotop_GLD_20261123000000.png",
@@ -5089,7 +5117,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/GLD/20261130/echotop_GLD_20261130092000.png"
     },
     "GRM": {
       "2026-11-23T00:00:00Z": "data/echotop/GRM/20261123/echotop_GRM_20261123000000.png",
@@ -5728,7 +5759,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/GRM/20261130/echotop_GRM_20261130092000.png"
     },
     "LID": {},
     "LLM": {},
@@ -6366,7 +6400,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/LPA/20261130/echotop_LPA_20261130092000.png"
     },
     "MAD": {},
     "MAL": {},
@@ -7007,7 +7044,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/NJR/20261130/echotop_NJR_20261130092000.png"
     },
     "PDG": {
       "2026-11-23T00:00:00Z": "data/echotop/PDG/20261123/echotop_PDG_20261123000000.png",
@@ -7645,7 +7685,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/PDG/20261130/echotop_PDG_20261130092000.png"
     },
     "PMA": {},
     "SAN": {},
@@ -8288,7 +8331,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/SFT/20261130/echotop_SFT_20261130092000.png"
     },
     "SLS": {
       "2026-11-23T00:00:00Z": "data/echotop/SLS/20261123/echotop_SLS_20261123000000.png",
@@ -8926,7 +8972,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/SLS/20261130/echotop_SLS_20261130092000.png"
     },
     "SSE": {
       "2026-11-23T00:00:00Z": "data/echotop/SSE/20261123/echotop_SSE_20261123000000.png",
@@ -9500,7 +9549,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/SSE/20261130/echotop_SSE_20261130092000.png"
     },
     "TJV": {
       "2026-11-23T00:00:00Z": "data/echotop/TJV/20261123/echotop_TJV_20261123000000.png",
@@ -10140,7 +10192,10 @@
       "2026-11-30T07:10:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130071000.png",
       "2026-11-30T07:20:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130072000.png",
       "2026-11-30T07:30:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130073000.png",
-      "2026-11-30T07:40:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130074000.png"
+      "2026-11-30T07:40:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130074000.png",
+      "2026-11-30T09:00:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130090000.png",
+      "2026-11-30T09:10:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130091000.png",
+      "2026-11-30T09:20:00Z": "data/echotop/TJV/20261130/echotop_TJV_20261130092000.png"
     },
     "VAL": {},
     "ZAR": {}
