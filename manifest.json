@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-19T20:11:45Z",
+  "actualitzat": "2026-12-19T20:21:37Z",
   "composit": {
     "2026-12-12T00:00:00Z": "data/composit/20261212/radar_20261212000000.png",
     "2026-12-12T00:10:00Z": "data/composit/20261212/radar_20261212001000.png",
@@ -1075,7 +1075,8 @@
     "2026-12-19T19:20:00Z": "data/composit/20261219/radar_20261219192000.png",
     "2026-12-19T19:30:00Z": "data/composit/20261219/radar_20261219193000.png",
     "2026-12-19T19:40:00Z": "data/composit/20261219/radar_20261219194000.png",
-    "2026-12-19T19:50:00Z": "data/composit/20261219/radar_20261219195000.png"
+    "2026-12-19T19:50:00Z": "data/composit/20261219/radar_20261219195000.png",
+    "2026-12-19T20:10:00Z": "data/composit/20261219/radar_20261219201000.png"
   },
   "echotop_composit": {
     "2026-12-12T00:10:00Z": "data/echotop/composit/20261212/echotop_20261212001000.png",
@@ -1815,7 +1816,8 @@
     "2026-12-19T19:20:00Z": "data/echotop/composit/20261219/echotop_20261219192000.png",
     "2026-12-19T19:30:00Z": "data/echotop/composit/20261219/echotop_20261219193000.png",
     "2026-12-19T19:40:00Z": "data/echotop/composit/20261219/echotop_20261219194000.png",
-    "2026-12-19T19:50:00Z": "data/echotop/composit/20261219/echotop_20261219195000.png"
+    "2026-12-19T19:50:00Z": "data/echotop/composit/20261219/echotop_20261219195000.png",
+    "2026-12-19T20:00:00Z": "data/echotop/composit/20261219/echotop_20261219200000.png"
   },
   "radars_individuals": {
     "AHR": {
@@ -10403,7 +10405,8 @@
       "2026-12-19T19:20:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219192000.png",
       "2026-12-19T19:30:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219193000.png",
       "2026-12-19T19:40:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219194000.png",
-      "2026-12-19T19:50:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219195000.png"
+      "2026-12-19T19:50:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219195000.png",
+      "2026-12-19T20:00:00Z": "data/echotop/SSE/20261219/echotop_SSE_20261219200000.png"
     },
     "TJV": {
       "2026-12-12T00:10:00Z": "data/echotop/TJV/20261212/echotop_TJV_20261212001000.png",
