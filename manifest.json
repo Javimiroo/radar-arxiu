@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-27T10:51:07Z",
+  "actualitzat": "2026-12-27T11:01:41Z",
   "composit": {
     "2026-12-20T00:00:00Z": "data/composit/20261220/radar_20261220000000.png",
     "2026-12-20T00:10:00Z": "data/composit/20261220/radar_20261220001000.png",
@@ -1036,7 +1036,15 @@
     "2026-12-27T08:30:00Z": "data/composit/20261227/radar_20261227083000.png",
     "2026-12-27T08:50:00Z": "data/composit/20261227/radar_20261227085000.png",
     "2026-12-27T09:00:00Z": "data/composit/20261227/radar_20261227090000.png",
-    "2026-12-27T09:10:00Z": "data/composit/20261227/radar_20261227091000.png"
+    "2026-12-27T09:10:00Z": "data/composit/20261227/radar_20261227091000.png",
+    "2026-12-27T09:20:00Z": "data/composit/20261227/radar_20261227092000.png",
+    "2026-12-27T09:30:00Z": "data/composit/20261227/radar_20261227093000.png",
+    "2026-12-27T09:50:00Z": "data/composit/20261227/radar_20261227095000.png",
+    "2026-12-27T10:00:00Z": "data/composit/20261227/radar_20261227100000.png",
+    "2026-12-27T10:10:00Z": "data/composit/20261227/radar_20261227101000.png",
+    "2026-12-27T10:20:00Z": "data/composit/20261227/radar_20261227102000.png",
+    "2026-12-27T10:30:00Z": "data/composit/20261227/radar_20261227103000.png",
+    "2026-12-27T10:40:00Z": "data/composit/20261227/radar_20261227104000.png"
   },
   "echotop_composit": {
     "2026-12-20T00:00:00Z": "data/echotop/composit/20261220/echotop_20261220000000.png",
